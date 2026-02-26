@@ -1,0 +1,21 @@
+ticket_id,message,actual_category,predicted_category,is_correct
+1,"Hi team, I just checked my credit card statement and noticed two identical charges of $49.99 on the 15th of this month. Can you please check my account and refund the duplicate charge as soon as possible?",Billing,Billing,True
+2,"Since the update yesterday, whenever I try to export my monthly report to a PDF, the application completely freezes and I have to force quit. I'm using Chrome on Windows 11, please advise.",Technical,Technical,True
+3,I've been trying to log into my dashboard since this morning but I keep getting an 'Invalid Credentials' error. I clicked 'Forgot Password' but haven't received any reset emails in my inbox or spam folder.,Account,Account,True
+4,"My corporate credit card has expired and the new one was just issued. I need to update my payment method before the next billing cycle, but the payment portal is throwing an error when I try to save.",Billing,Billing,True
+5,"We are integrating your REST API into our backend, but we keep encountering sporadic 500 Internal Server Errors when hitting the /v2/users endpoint. It seems to happen during peak load times.",Technical,Technical,True
+6,Our lead developer left the company yesterday and I urgently need to change the primary email address and ownership associated with our corporate profile. How do I go about doing this?,Account,Account,True
+7,Our accounting department requires a formal invoice for the annual enterprise subscription renewal that was processed last week. I can't find a download link anywhere in the billing history.,Billing,Billing,True
+8,"The webhook integration we set up for real-time notifications drops the connection exactly every 5 minutes. It forces our server to constantly reconnect, missing events in the process.",Technical,Technical,True
+9,I've decided to move to a different vendor and would like to delete my account permanently to ensure all my personal data is wiped from your servers in compliance with GDPR.,Account,Account,True
+10,"I was reviewing this month's invoice and noticed I was charged $150 instead of my usual $99 tier rate. We haven't added any new seats or exceeded our API limits, so I'm confused about the overage.",Billing,Billing,True
+11,"The dark mode toggle in the settings menu is completely unresponsive on the iOS mobile app. The toggle visually slides over, but the UI remains in light mode even after an app restart.",Technical,Technical,True
+12,"Can you help me add a secondary administrator to my workspace? The UI says I don't have permissions, even though I am the one who originally created this organization.",Account,Account,True
+13,"Your promotional email clearly stated a discounted price of $10/month for the first six months, but my receipt from today shows I was billed the full $15 rate. Please correct this.",Billing,Billing,True
+14,"We are trying to export our customer list to a CSV file, but the generated file is consistently omitting the last three columns (Phone, Address, Last Login). This is blocking our marketing campaign.",Technical,Technical,True
+15,My account is currently locked out because I accidentally typed the wrong password too many times while trying to configure my new laptop. Could you please lift the lockout?,Account,Account,True
+16,Please cancel my premium subscription effective immediately. I don't need the advanced features anymore and want to make sure I am not automatically charged when the renewal date hits tomorrow.,Billing,Billing,True
+17,There is severe latency when querying the analytics endpoint. Requests that used to take 200ms are now timing out after 30 seconds. Can someone from engineering look into this?,Technical,Technical,True
+18,"I need to set up Two-Factor Authentication (2FA) for my profile to comply with our new internal security policies, but I don't see the option available in the Security tab.",Account,Account,True
+19,"I cancelled my subscription last week within the 14-day money-back guarantee window, but the refund hasn't appeared in my bank account yet. Could you provide a transaction ID or status update?",Billing,Billing,True
+20,Images aren't rendering on the main dashboard for any user in our workspace. We just see broken image icons. I've cleared cache and cookies but the issue persists across all browsers.,Technical,Technical,True

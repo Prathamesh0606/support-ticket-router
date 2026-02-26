@@ -1,0 +1,7 @@
+langchain-google-genai>=4.2.1
+langgraph>=1.0.9
+langchain-core>=1.2.16
+pydantic>=2.12.5
+pandas>=3.0.1
+python-dotenv>=1.2.1
+scikit-learn>=1.8.0
